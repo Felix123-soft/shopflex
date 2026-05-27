@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- sales.xml — stores all sales records -->
+<sales>
+  <sale>
+    <id>1</id>
+    <product>Radio</product>
+    <qty>2</qty>
+    <price>55000</price>
+    <total>110000</total>
+    <date>2026-05-27</date>
+  </sale>
+  <sale>
+    <id>2</id>
+    <product>Hisense</product>
+    <qty>3</qty>
+    <price>2500000</price>
+    <total>7500000</total>
+    <date>2026-05-27</date>
+  </sale>
+</sales>

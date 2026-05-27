@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- products.xml — stores all products -->
+<products>
+  <product>
+    <id>1</id>
+    <name>Radio</name>
+    <category>Electronics</category>
+    <price>55000</price>
+    <stock>2</stock>
+  </product>
+  <product>
+    <id>2</id>
+    <name>Hisense</name>
+    <category>Electronics</category>
+    <price>2500000</price>
+    <stock>3</stock>
+  </product>
+</products>
